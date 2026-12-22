@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# These unused model downloads exceed GitHub's per-file size limit.
+# The app currently loads the two MediaPipe TFLite files below instead.
+models/multilingual-e5-small/
+models/multilingual-go-emotions/
